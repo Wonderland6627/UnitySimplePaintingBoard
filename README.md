@@ -1,37 +1,34 @@
 # UnitySimplePaintingBoard
 
-#### 介绍
-简易的画板，使用Unity的OpenGL库
+一个基于 Unity `GL` 绘制接口的简易画板示例。
 
-#### 软件架构
-软件架构说明
+## 功能
 
+- 鼠标拖拽绘制矩形、三角形和梯形
+- 选择图形填充色与线框颜色，支持渐变效果
+- 使用项目内的材质贴图绘制
+- 调整透明度、缩放和翻转图形
+- 使用橡皮擦，以及重置当前绘制状态
 
-#### 安装教程
+## 环境
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+- Unity：`2018.2.17f1`
+- 项目入口场景：`Assets/Scenes/SampleScene.unity`
 
-#### 使用说明
+## 运行
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+1. 克隆或下载本仓库。
+2. 使用 Unity Hub 打开项目目录；如需保持原项目兼容性，建议使用 Unity `2018.2.17f1`。
+3. 在 Unity 编辑器中打开 `Assets/Scenes/SampleScene.unity`。
+4. 点击 **Play**，在画布区域按住鼠标左键并拖动绘制。
+5. 使用场景中的 UI 按钮选择形状、颜色或其他操作。
 
-#### 参与贡献
+## 项目结构
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+- `Assets/Scripts/DrawRect.cs`：图形绘制与交互逻辑
+- `Assets/Scenes/SampleScene.unity`：示例场景
+- `Assets/Material/`：项目使用的图片和材质资源
 
+## 说明
 
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+这是一个简易示例项目，主要用于演示 Unity 中使用 `GL` 绘制基本图形。项目采用 MIT License，详见 [`LICENSE`](LICENSE)。
